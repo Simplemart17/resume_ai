@@ -24,7 +24,11 @@ const plexMono = IBM_Plex_Mono({
   subsets: ["latin"],
 });
 
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
+const APP_URL =
+  process.env.NEXT_PUBLIC_APP_URL ||
+  (process.env.NODE_ENV === "production"
+    ? "https://resume.hmverge.work"
+    : "http://localhost:3000");
 const TITLE = "ResumeAI Pro — written for people, read by machines";
 const DESCRIPTION =
   "Most resumes are screened by software before a person sees them. Build a cleanly typeset resume, score it against any job description, and fix what the parser can't see — before you apply.";

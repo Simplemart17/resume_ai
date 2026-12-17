@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { LegalDocument, type LegalSection } from '@/components/legal/LegalDocument';
 
 const EFFECTIVE_DATE = 'July 16, 2026';
-const CONTACT = 'privacy@simplemart.dev';
+const CONTACT = 'support@hmverge.work';
 const JURISDICTION = 'Province of Manitoba and the federal laws of Canada applicable therein';
 
 export const metadata: Metadata = {
