@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { LegalDocument, type LegalSection } from '@/components/legal/LegalDocument';
 
 const EFFECTIVE_DATE = 'July 16, 2026';
-const CONTACT = 'privacy@simplemart.dev';
+const CONTACT = 'support@hmverge.work';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy — ResumeAI Pro',
